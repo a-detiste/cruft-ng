@@ -1,1 +1,4 @@
 /etc/adduser.conf
+/var/lib/adduser
+/var/lib/adduser/state
+/var/lib/adduser/state.lock
